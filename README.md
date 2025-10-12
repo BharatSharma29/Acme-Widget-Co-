@@ -45,7 +45,7 @@ basket-kata/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/basket-kata.git
+git clone https://github.com/BharatSharma29>/basket-kata.git
 cd basket-kata
 
 ### Install dependencies
